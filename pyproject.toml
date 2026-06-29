@@ -1,0 +1,14 @@
+[project]
+name = "0necrit-api"
+version = "0.1.0"
+description = "VGC Pokemon AI decision API"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.100",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.0",
+    "orjson>=3.10",
+]
+
+[project.optional-dependencies]
+test = ["httpx>=0.28", "pytest>=8.0"]
